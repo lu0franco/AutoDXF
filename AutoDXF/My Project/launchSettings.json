@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Perfil 1": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Autodesk\\Inventor 2027\\Bin\\Inventor.exe",
+      "workingDirectory": "C:\\Program Files\\Autodesk\\Inventor 2027\\Bin"
+    }
+  }
+}

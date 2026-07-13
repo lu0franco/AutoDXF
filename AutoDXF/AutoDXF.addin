@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Addin Type="Standard">
+	<ClassId>{a6f1628c-37b6-4684-b96f-928c545a7374}</ClassId>
+	<ClientId>{a6f1628c-37b6-4684-b96f-928c545a7374}</ClientId>
+	<DisplayName>AutoDXF Export</DisplayName>
+	<Description>Automated DXF export for sheet metal parts</Description>
+	<Assembly>AutoDXF.dll</Assembly>
+	<LoadOnStartUp>1</LoadOnStartUp>
+	<UserUnloadable>1</UserUnloadable>
+	<Hidden>0</Hidden>
+</Addin>
